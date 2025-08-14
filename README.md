@@ -4,16 +4,18 @@
 
 ## Informações Gerais
 
-Nome:
-Matricula:
+Nome: Isabelly Layssa Santos Araujo
+Matricula: 894520
 
 ## Tela de inspeção com navegador
 
 `<Coloque aqui o print da tela de inspeção do seu navegador>`
+![alt text](<images/Captura de tela 2025-08-14 152945.png>)
 
 ## Tela de projeto no Replit
 
 `<Coloque aqui o print da tela do projeto no Replit>`
+![alt text](<images/Captura de tela 2025-08-14 154403.png>)
 
 
 ## Orientações sobre Linguagem MarkDown
